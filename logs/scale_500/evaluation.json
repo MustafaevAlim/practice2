@@ -1,0 +1,86 @@
+{
+  "checkpoint": "model_500.pt",
+  "device": "cpu",
+  "episodes": [
+    {
+      "seed": 42,
+      "reward": 435.39897030591965,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.2438934098834063,
+      "closest_gripper_m": 0.03832138329744339
+    },
+    {
+      "seed": 43,
+      "reward": 143.770285487175,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.38690857596497646,
+      "closest_gripper_m": 0.1381605565547943
+    },
+    {
+      "seed": 44,
+      "reward": 384.94196313619614,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.43145646958265704,
+      "closest_gripper_m": 0.041366904973983765
+    },
+    {
+      "seed": 45,
+      "reward": 216.2171038389206,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.3733172400820055,
+      "closest_gripper_m": 0.10162083804607391
+    },
+    {
+      "seed": 46,
+      "reward": 163.2014170885086,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.3968711857980847,
+      "closest_gripper_m": 0.12981286644935608
+    },
+    {
+      "seed": 47,
+      "reward": 180.27696228027344,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.2983378210609629,
+      "closest_gripper_m": 0.11814653873443604
+    },
+    {
+      "seed": 48,
+      "reward": 334.71264892816544,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.36325588258359104,
+      "closest_gripper_m": 0.04105328768491745
+    },
+    {
+      "seed": 49,
+      "reward": 190.72702890634537,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.43564459376459475,
+      "closest_gripper_m": 0.11301097273826599
+    },
+    {
+      "seed": 50,
+      "reward": 210.45615059137344,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.3886722228814188,
+      "closest_gripper_m": 0.08060871809720993
+    },
+    {
+      "seed": 51,
+      "reward": 170.831501185894,
+      "grasp": false,
+      "success": false,
+      "distance_m": 0.38355629945451847,
+      "closest_gripper_m": 0.16101522743701935
+    }
+  ]
+}

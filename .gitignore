@@ -1,0 +1,10 @@
+__pycache__/
+*.tmp
+logs/*/git/
+logs/*/*.log
+logs/*/model_*.pt
+!logs/baseline/model_1000.pt
+!logs/scale_500/model_500.pt
+!logs/box_target_strong/model_1000.pt
+!logs/qpos_strong/model_1000.pt
+!logs/floor_collision_2_5/model_1000.pt

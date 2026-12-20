@@ -1,0 +1,7 @@
+[
+  {"name": "baseline", "change": "Дефолтная конфигурация", "args": [], "final_iteration": 1000},
+  {"name": "scale_500", "change": "max_iters: 1001 → 501", "args": ["--max_iters", "501"], "final_iteration": 500},
+  {"name": "box_target_strong", "change": "env_cfg.reward_config.scales.box_target = 40.0", "args": ["--reward-scale", "box_target", "40.0"], "final_iteration": 1000},
+  {"name": "qpos_strong", "change": "env_cfg.reward_config.scales.robot_target_qpos = 30.0", "args": ["--reward-scale", "robot_target_qpos", "30.0"], "final_iteration": 1000},
+  {"name": "floor_collision_2_5", "change": "env_cfg.reward_config.scales.no_floor_collision = 2.5", "args": ["--reward-scale", "no_floor_collision", "2.5"], "final_iteration": 1000}
+]
